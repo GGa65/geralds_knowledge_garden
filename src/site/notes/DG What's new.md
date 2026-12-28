@@ -13,6 +13,8 @@ Das liegt am technischen Ablauf, und sollte eigentlich nicht sein. Kann aber ebe
 
 | New                                                                                                                                                                      | Modified   | Ort                |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------------------ |
+| [[+Efforts/Learnings/Buch XYZ\|Buch XYZ]]                                                                                                                             | 2026-11-22 | +Efforts/Learnings |
+| [[+Efforts/Learnings/Buch ABC\|Buch ABC]]                                                                                                                             | 2026-11-22 | +Efforts/Learnings |
 | [[+References/Terms/Personalisiertes oder Selbstgesteuertes Lernen\|Personalisiertes oder Selbstgesteuertes Lernen]]                                                  | 2026-11-21 | +References/Terms  |
 | [[+Efforts/Notes/Kritik an personalisiertem selbstgesteuertem individualisiertem Lernen\|Kritik an personalisiertem selbstgesteuertem individualisiertem Lernen]]     | 2026-11-21 | +Efforts/Notes     |
 | [[+References/Terms/Bildungsgerechtigkeit\|Bildungsgerechtigkeit]]                                                                                                    | 2026-11-21 | +References/Terms  |
@@ -41,8 +43,6 @@ Das liegt am technischen Ablauf, und sollte eigentlich nicht sein. Kann aber ebe
 | [[+References/Quotes/Benachteiligung bei Digitalen Kompetenzen\|Benachteiligung bei Digitalen Kompetenzen]]                                                           | 2026-08-12 | +References/Quotes |
 | [[+References/Terms/Serendipity\|Serendipity]]                                                                                                                        | 2026-08-11 | +References/Terms  |
 | [[+References/Terms/SMART\|SMART]]                                                                                                                                    | 2026-08-11 | +References/Terms  |
-| [[+References/Terms/Rumination\|Rumination]]                                                                                                                          | 2026-08-11 | +References/Terms  |
-| [[+References/Terms/Geschäftsfunktion\|Geschäftsfunktion]]                                                                                                            | 2026-08-11 | +References/Terms  |
 
 { .block-language-dataview}
 ---

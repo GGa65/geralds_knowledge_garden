@@ -31,9 +31,9 @@ Verwalte diese Aufgaben auf einen Blick mittels [Obsidian](https://obsidian.md)
 
 
 
-- [ ] #task BOOK BLOGGING TASK 1 ➕ 2026-02-13
-- [ ] #task BOOK BLOGGING TASK 2 ➕ 2026-02-13
-- [ ] #task BOOK BLOGGING TASK 3 ➕ 2026-02-13
+- [x] #task BOOK BLOGGING TASK 1 ➕ 2026-02-13 ✅ 2026-11-22
+- [x] #task BOOK BLOGGING TASK 2 ➕ 2026-02-13 ✅ 2026-11-22
+- [x] #task BOOK BLOGGING TASK 3 ➕ 2026-02-13 ✅ 2026-11-22
 
 
 
