@@ -1,13 +1,17 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/about-me/","tags":["class/admin"],"created":"2026-08-10T09:31:28.926+02:00","updated":"2026-08-10T09:31:28.927+02:00","dg-note-properties":{"tags":["class/admin"],"date created":"2023-11-05T16:17:00","up":["[[DG Home]]","[[Willkommen!]]"],"X":["[[+Atlas/About Knowledge Garden + Zettelkästchen]]"]}}
+{"dg-publish":true,"permalink":"/atlas/about-me/","tags":["class/admin"],"created":"2026-08-10T09:31:28.926+02:00","updated":"2026-12-28T14:28:41.344+01:00","dg-note-properties":{"tags":["class/admin"],"date created":"2023-11-05T16:17:00","up":["[[DG Home]]","[[Willkommen!]]"],"X":["[[+Atlas/About Knowledge Garden + Zettelkästchen]]"]}}
 ---
 
 
 > [!INFO]   **Über mich** oder **About me**
 > 
-> Ich bin Gerald G. und unter dem Handle [@gg@colearn.social](https://colearn.social/@gg) auf Mastodon oder [@gga65.bsky.social](https://bsky.app/profile/gga65.bsky.social) auf "bluesky" zu finden.
+> Ich bin Gerald G. und 
+> - unter dem Handle [@gg@colearn.social](https://colearn.social/@gg) auf Mastodon 
+> - oder [@gga65.bsky.social](https://bsky.app/profile/gga65.bsky.social) auf "bluesky" zu finden.
 > 
-> Ich bin ein weißer Mann und Deutscher, Jahrgang 1965 und erkläre im Vollbesitz meiner Sinne: Dafür kann ich nichts und dazu stehe ich! Ich meine, es ist weder Verdienst Deutscher von Geburt zu sein noch als Nachkomme weißer Menschen ebenfalls weiß zu sein.  
+> Ich bin ein weißer Mann und Deutscher, Jahrgang 1965 und erkläre im Vollbesitz meiner Sinne: Dafür kann ich nichts und dazu stehe ich! 
+> 
+> Ich meine, es ist weder Verdienst Deutscher von Geburt zu sein noch als Nachkomme weißer Menschen ebenfalls weiß zu sein.  
 > 
 > Ich bin verheiratet und Vater zweier ganz wunderbar geratenen Töchter. Dafür kann ich was, und die Beiden sind das Beste, was mir je passiert ist.
 > 

@@ -13,6 +13,10 @@ Das liegt am technischen Ablauf, und sollte eigentlich nicht sein. Kann aber ebe
 
 | New                                                                                                                                                                      | Modified   | Ort                |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------------------ |
+| [[DG Home\|DG Home]]                                                                                                                                                  | 2026-12-28 |                    |
+| [[+Calendar/DG Gedankensalat-Tagebuch\|DG Gedankensalat-Tagebuch]]                                                                                                    | 2026-12-28 | +Calendar          |
+| [[+Atlas/About Knowledge Garden + Zettelkästchen\|About Knowledge Garden + Zettelkästchen]]                                                                           | 2026-12-28 | +Atlas             |
+| [[+Atlas/About me\|About me]]                                                                                                                                         | 2026-12-28 | +Atlas             |
 | [[+Efforts/Learnings/Buch XYZ\|Buch XYZ]]                                                                                                                             | 2026-11-22 | +Efforts/Learnings |
 | [[+Efforts/Learnings/Buch ABC\|Buch ABC]]                                                                                                                             | 2026-11-22 | +Efforts/Learnings |
 | [[+References/Terms/Personalisiertes oder Selbstgesteuertes Lernen\|Personalisiertes oder Selbstgesteuertes Lernen]]                                                  | 2026-11-21 | +References/Terms  |
@@ -39,10 +43,6 @@ Das liegt am technischen Ablauf, und sollte eigentlich nicht sein. Kann aber ebe
 | [[+Efforts/Notes/mein PKM System um eine KI-Zwiebelschale erweitert\|mein PKM System um eine KI-Zwiebelschale erweitert]]                                             | 2026-08-12 | +Efforts/Notes     |
 | [[+Efforts/Notes/Digitale Souveränität - Teil 1\|Digitale Souveränität - Teil 1]]                                                                                     | 2026-08-12 | +Efforts/Notes     |
 | [[+Efforts/Notes/Aufgaben-Automation und Management für BloggerInnen\|Aufgaben-Automation und Management für BloggerInnen]]                                           | 2026-08-12 | +Efforts/Notes     |
-| [[+Efforts/Notes/Aufgaben-Automation und Management für BloggerInnen 2\|Aufgaben-Automation und Management für BloggerInnen 2]]                                       | 2026-08-12 | +Efforts/Notes     |
-| [[+References/Quotes/Benachteiligung bei Digitalen Kompetenzen\|Benachteiligung bei Digitalen Kompetenzen]]                                                           | 2026-08-12 | +References/Quotes |
-| [[+References/Terms/Serendipity\|Serendipity]]                                                                                                                        | 2026-08-11 | +References/Terms  |
-| [[+References/Terms/SMART\|SMART]]                                                                                                                                    | 2026-08-11 | +References/Terms  |
 
 { .block-language-dataview}
 ---

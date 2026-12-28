@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/dg-home/","tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"created":"2026-08-10T09:39:53.031+02:00","updated":"2026-08-10T09:39:53.032+02:00","dg-note-properties":{"tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"date created":"2023-11-05T10:40:00","created":"2023-11-05","related":null}}
+{"dg-publish":true,"permalink":"/dg-home/","tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"created":"2026-08-10T09:39:53.031+02:00","updated":"2026-12-28T14:34:45.517+01:00","dg-note-properties":{"tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"date created":"2023-11-05T10:40:00","created":"2023-11-05","related":null}}
 ---
 
-| [[+Atlas/About me\|About me]] | [[+Atlas/About Knowledge Garden + Zettelkästchen\|About Knowledge Garden + Zettelkästchen]] | [Ich auf Mastodon](https://colearn.social/@gg) | [[+About (2026)\|+About (2026)]] 
+[[+Atlas/About me\|About me]] | [[+Atlas/About Knowledge Garden\|About Knowledge Garden]] | [Ich auf Mastodon](https://colearn.social/@gg) | [[+About PKM (2026)\|+About PKM (2026)]] 
 
 # Willkommen auf knowledge-garden.de
 
@@ -19,9 +19,13 @@ ich freue mich, dass Du hierhergefunden hast.
 
 > [!INFO]   **Über mich** oder **About me**
 > 
-> Ich bin Gerald G. und unter dem Handle [@gg@colearn.social](https://colearn.social/@gg) auf Mastodon oder [@gga65.bsky.social](https://bsky.app/profile/gga65.bsky.social) auf "bluesky" zu finden.
+> Ich bin Gerald G. und 
+> - unter dem Handle [@gg@colearn.social](https://colearn.social/@gg) auf Mastodon 
+> - oder [@gga65.bsky.social](https://bsky.app/profile/gga65.bsky.social) auf "bluesky" zu finden.
 > 
-> Ich bin ein weißer Mann und Deutscher, Jahrgang 1965 und erkläre im Vollbesitz meiner Sinne: Dafür kann ich nichts und dazu stehe ich! Ich meine, es ist weder Verdienst Deutscher von Geburt zu sein noch als Nachkomme weißer Menschen ebenfalls weiß zu sein.  
+> Ich bin ein weißer Mann und Deutscher, Jahrgang 1965 und erkläre im Vollbesitz meiner Sinne: Dafür kann ich nichts und dazu stehe ich! 
+> 
+> Ich meine, es ist weder Verdienst Deutscher von Geburt zu sein noch als Nachkomme weißer Menschen ebenfalls weiß zu sein.  
 > 
 > Ich bin verheiratet und Vater zweier ganz wunderbar geratenen Töchter. Dafür kann ich was, und die Beiden sind das Beste, was mir je passiert ist.
 > 
