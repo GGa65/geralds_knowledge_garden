@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/dg-what-s-new/","tags":["class/index"],"created":"2024-01-05T18:30:44.557+01:00","updated":"2026-05-09T15:08:26.738+02:00","dg-note-properties":{"tags":["class/index"],"up":["[[DG Home]]"],"updated":"2024-01-06"}}
+{"dg-publish":true,"permalink":"/dg-what-s-new/","tags":["class/index"],"noteIcon":"","created":"2024-01-05T18:30:44.557+01:00","updated":"2026-05-09T15:08:26.738+02:00","dg-note-properties":{"tags":["class/index"],"up":["[[DG Home]]"],"updated":"2024-01-06"}}
 ---
 
 

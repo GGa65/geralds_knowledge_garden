@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/efforts/about-efforts/","tags":["class/admin","thema/PKM"],"created":"2024-02-17T15:52:34.119+01:00","updated":"2026-11-21T16:57:29.396+01:00","dg-note-properties":{"tags":["class/admin","thema/PKM"],"created":"2024-02-17","related":["[[+Atlas/INDIZEES/MoC Closed Efforts]]"],"gg-pkm-class":["PKM-Administration"]}}
+{"dg-publish":true,"permalink":"/efforts/about-efforts/","tags":["class/admin","thema/PKM"],"noteIcon":"","created":"2024-02-17T15:52:34.119+01:00","updated":"2026-11-21T16:57:29.396+01:00","dg-note-properties":{"tags":["class/admin","thema/PKM"],"created":"2024-02-17","related":["[[+Atlas/INDIZEES/MoC Closed Efforts]]"],"gg-pkm-class":["PKM-Administration"]}}
 ---
 
 

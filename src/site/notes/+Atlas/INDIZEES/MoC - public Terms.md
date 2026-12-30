@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/indizees/mo-c-public-terms/","tags":["class/index"],"created":"2024-10-20T11:45:03.000+02:00","updated":"2026-11-02T18:09:29.754+01:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-28T16:06:00"}}
+{"dg-publish":true,"permalink":"/atlas/indizees/mo-c-public-terms/","tags":["class/index"],"noteIcon":"","created":"2024-10-20T11:45:03.000+02:00","updated":"2026-11-02T18:09:29.754+01:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-28T16:06:00"}}
 ---
 
 

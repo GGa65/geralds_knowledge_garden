@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/calendar/dg-gedankensalat-tagebuch/","tags":["class/diary"],"created":"2024-10-20T16:47:36.331+02:00","updated":"2026-12-28T14:34:45.483+01:00","dg-note-properties":{"tags":["class/diary"],"created":"2024-10-20","up":["[[DG Home]]"],"related":null}}
+{"dg-publish":true,"permalink":"/calendar/dg-gedankensalat-tagebuch/","tags":["class/diary"],"noteIcon":"","created":"2024-10-20T16:47:36.331+02:00","updated":"2026-12-28T14:34:45.483+01:00","dg-note-properties":{"tags":["class/diary"],"created":"2024-10-20","up":["[[DG Home]]"],"related":null}}
 ---
 
 ## Gedankensalat

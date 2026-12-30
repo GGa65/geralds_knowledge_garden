@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/about-me/","tags":["class/admin"],"created":"2026-08-10T09:31:28.926+02:00","updated":"2026-12-28T14:28:41.344+01:00","dg-note-properties":{"tags":["class/admin"],"date created":"2023-11-05T16:17:00","up":["[[DG Home]]","[[Willkommen!]]"],"X":["[[+Atlas/About Knowledge Garden + Zettelkästchen]]"]}}
+{"dg-publish":true,"permalink":"/atlas/about-me/","tags":["class/admin"],"noteIcon":"","created":"2026-08-10T09:31:28.926+02:00","updated":"2026-12-28T14:28:41.344+01:00","dg-note-properties":{"tags":["class/admin"],"date created":"2023-11-05T16:17:00","up":["[[DG Home]]","[[Willkommen!]]"],"X":["[[+Atlas/About Knowledge Garden + Zettelkästchen]]"]}}
 ---
 
 

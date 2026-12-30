@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/indizees/mo-c-public-outcome-knowledge-garden-de/","tags":["class/index"],"created":"2026-08-10T09:31:25.385+02:00","updated":"2026-08-10T09:31:25.386+02:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-05T15:43:00","up":[]}}
+{"dg-publish":true,"permalink":"/atlas/indizees/mo-c-public-outcome-knowledge-garden-de/","tags":["class/index"],"noteIcon":"","created":"2026-08-10T09:31:25.385+02:00","updated":"2026-08-10T09:31:25.386+02:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-05T15:43:00","up":[]}}
 ---
 
 

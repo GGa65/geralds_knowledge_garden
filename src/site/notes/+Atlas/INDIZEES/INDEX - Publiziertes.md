@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/indizees/index-publiziertes/","tags":["class/index"],"created":"2026-08-10T09:31:23.746+02:00","updated":"2026-08-10T09:31:23.747+02:00","dg-note-properties":{"tags":["class/index"],"created":"2026-05-09","indexStatus":null,"Zielfolder":["+Atlas/Indizees"]}}
+{"dg-publish":true,"permalink":"/atlas/indizees/index-publiziertes/","tags":["class/index"],"noteIcon":"","created":"2026-08-10T09:31:23.746+02:00","updated":"2026-08-10T09:31:23.747+02:00","dg-note-properties":{"tags":["class/index"],"created":"2026-05-09","indexStatus":null,"Zielfolder":["+Atlas/Indizees"]}}
 ---
 
 

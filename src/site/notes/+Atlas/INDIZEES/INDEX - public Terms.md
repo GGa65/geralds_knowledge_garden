@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/atlas/indizees/index-public-terms/","tags":["class/index"],"created":"2026-08-10T09:31:24.289+02:00","updated":"2026-08-10T09:31:24.289+02:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-28T16:06:00"}}
+{"dg-publish":true,"permalink":"/atlas/indizees/index-public-terms/","tags":["class/index"],"noteIcon":"","created":"2026-08-10T09:31:24.289+02:00","updated":"2026-08-10T09:31:24.289+02:00","dg-note-properties":{"tags":["class/index"],"date created":"2023-11-28T16:06:00"}}
 ---
 
 

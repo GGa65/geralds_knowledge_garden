@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/dg-home/","tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"created":"2026-08-10T09:39:53.031+02:00","updated":"2026-12-28T14:34:45.517+01:00","dg-note-properties":{"tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"date created":"2023-11-05T10:40:00","created":"2023-11-05","related":null}}
+{"dg-publish":true,"permalink":"/dg-home/","tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"noteIcon":"","created":"2026-08-10T09:39:53.031+02:00","updated":"2026-12-28T14:34:45.517+01:00","dg-note-properties":{"tags":["class/HOMEPAGE","#obsidian/public","gardenEntry"],"date created":"2023-11-05T10:40:00","created":"2023-11-05","related":null}}
 ---
 
 [[+Atlas/About me\|About me]] | [[+Atlas/About Knowledge Garden\|About Knowledge Garden]] | [Ich auf Mastodon](https://colearn.social/@gg) | [[+About PKM (2026)\|+About PKM (2026)]] 

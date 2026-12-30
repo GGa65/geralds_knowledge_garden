@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/efforts/notes/kritik-an-personalisiertem-selbstgesteuertem-individualisiertem-lernen/","tags":["class/effort","class/log"],"created":"2026-11-21T17:57:09.020+01:00","updated":"2026-11-21T18:05:15.306+01:00","dg-note-properties":{"tags":["class/effort","class/log"],"created":"2026-11-21","up":["[[+References/Sources/John Hattie warnt vor falsch verstandener Individualisierung des Lernens]]"],"template":"[[Templates/GGa Vierzack Effort-Note Template 2026]]","Zielfolder":["+Efforts/On","+Efforts/Ongoing","+Efforts/Schwebend","+Efforts/Sleeping","+Effort/Notes"]}}
+{"dg-publish":true,"permalink":"/efforts/notes/kritik-an-personalisiertem-selbstgesteuertem-individualisiertem-lernen/","tags":["class/effort","class/log"],"noteIcon":"","created":"2026-11-21T17:57:09.020+01:00","updated":"2026-11-21T18:05:15.306+01:00","dg-note-properties":{"tags":["class/effort","class/log"],"created":"2026-11-21","up":["[[+References/Sources/John Hattie warnt vor falsch verstandener Individualisierung des Lernens]]"],"template":"[[Templates/GGa Vierzack Effort-Note Template 2026]]","Zielfolder":["+Efforts/On","+Efforts/Ongoing","+Efforts/Schwebend","+Efforts/Sleeping","+Effort/Notes"]}}
 ---
 
 #### 2026-11-21
